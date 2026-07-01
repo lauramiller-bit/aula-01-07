@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Hardware</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #b5f5d5;
+            margin: 30px;
+        }
+
+        h1{
+            text-align: center;
+            color: #188f61;
+            margin-bottom: 30px;
+        }
+
+        /* Contêiner dos produtos */
+        .catalogo{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        /* Card */
+        .produto{
+            background-color: rgb(161, 235, 204);
+            width: 250px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        /* Imagem responsiva */
+        .produto img{
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        h2{
+            font-size: 22px;
+            color: #333;
+        }
+
+        .preco{
+            font-size: 26px;
+            color: #e53935;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px){
+            .catalogo{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CATÁLOGO DE HARDWARE</h1>
+
+    <div class="catalogo">
+
+        <div class="produto">
+            <img src="https://via.placeholder.com/200x150?text=Teclado" alt="Teclado Mecânico">
+            <h2>Teclado Mecânico RGB</h2>
+            <p class="preco">R$ 349,90</p>
+        </div>
+
+        <div class="produto">
+            <img src="https://via.placeholder.com/200x150?text=Mouse" alt="Mouse Gamer">
+            <h2>Mouse Gamer Wireless</h2>
+            <p class="preco">R$ 199,90</p>
+        </div>
+
+        <div class="produto">
+            <img src="https://via.placeholder.com/200x150?text=Headset" alt="Headset Gamer">
+            <h2>Headset Gamer</h2>
+            <p class="preco">R$ 279,90</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
